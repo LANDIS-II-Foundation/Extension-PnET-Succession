@@ -6,8 +6,8 @@ The PnET-Succession extension was originally based on the Biomass Succession ext
 
 # Release Notes
 
-- Latest official release: Version 6.1.3 — November 2026
-  - Update to UCL v2.0.2 and PnET Cohort Library v2.4.2
+- Latest official release: Version 6.1.3 — December 2026
+  - no version bump; incorporates updated Metadata and Succession Libraries
 - This version has functionality identical to v5.1, with documentation below. The new release is simply for compatibility with LANDIS-II v.8. This also means that calibrations performed for v5.1 should apply to simulations using this version.
 
 # Requirements
@@ -42,4 +42,5 @@ If you come across any issue or suspected bug, please post about it in the [issu
 Arjan de Bruijn: originally Purdue University; Eric Gustafson (emeritus), Brian Miranda, Brian Sturtevant:; US Forest Service, and Zaixing Zhou (University of New Hampshire)
 
 Mail : brian.r.sturtevant@usda.gov
+
 
